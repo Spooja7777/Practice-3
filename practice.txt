@@ -1,1 +1,0 @@
-BUG: Application crashes during login
